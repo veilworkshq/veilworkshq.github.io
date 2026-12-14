@@ -15,3 +15,7 @@ Static site (plain HTML + CSS), published with GitHub Pages at https://veilworks
 hello.veilworks@gmail.com
 
 When the app is on Google Play, replace `href="#"` on the "Google Play" buttons and remove the "coming soon" line.
+
+## Brand
+
+Logo, favicon and social image are in `/img/brand/` (logo "A · Fold"). Colors: Night `#0B1B3F`, Veil Blue `#2563EB`, Sky `#60A5FA`, Deep Blue `#1E3A8A`. Font: Manrope, self-hosted in `/fonts/` (SIL OFL).
