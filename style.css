@@ -1,9 +1,19 @@
+/* Manrope (SIL Open Font License, see /fonts/OFL.txt), hosted here so no visitor data goes to third parties */
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("/fonts/manrope-latin.woff2") format("woff2");
+}
+
 :root {
   --azul: #2563eb;
   --azul-escuro: #1e3a8a;
-  --noite: #0f1b3d;
-  --texto: #1a2033;
-  --suave: #5a6478;
+  --noite: #0b1b3f;
+  --ceu: #60a5fa;
+  --texto: #0b1b3f;
+  --suave: #475569;
   --linha: #e3e7ef;
   --fundo: #f6f8fb;
   --max: 1040px;
@@ -15,7 +25,7 @@ html { -webkit-text-size-adjust: 100%; }
 
 body {
   margin: 0;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   font-size: 17px;
   line-height: 1.6;
   color: var(--texto);
@@ -31,8 +41,9 @@ img { max-width: 100%; display: block; }
 
 /* Topo */
 .topo { border-bottom: 1px solid var(--linha); background: #fff; }
-.topo .envolve { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; flex-wrap: wrap; }
-.marca { font-weight: 700; font-size: 18px; color: var(--texto); text-decoration: none; letter-spacing: -0.01em; }
+.topo .envolve { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; flex-wrap: wrap; padding-top: 12px; padding-bottom: 12px; }
+.marca { display: inline-flex; align-items: center; text-decoration: none; }
+.marca img { height: 26px; width: auto; }
 .menu { display: flex; gap: 22px; flex-wrap: wrap; }
 .menu a { color: var(--suave); text-decoration: none; font-size: 15px; }
 .menu a:hover, .menu a[aria-current="page"] { color: var(--texto); }
