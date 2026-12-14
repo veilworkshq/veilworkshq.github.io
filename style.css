@@ -1,0 +1,160 @@
+:root {
+  --azul: #2563eb;
+  --azul-escuro: #1e3a8a;
+  --noite: #0f1b3d;
+  --texto: #1a2033;
+  --suave: #5a6478;
+  --linha: #e3e7ef;
+  --fundo: #f6f8fb;
+  --max: 1040px;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--texto);
+  background: #fff;
+}
+
+a { color: var(--azul); }
+a:hover { color: var(--azul-escuro); }
+
+img { max-width: 100%; display: block; }
+
+.envolve { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+/* Topo */
+.topo { border-bottom: 1px solid var(--linha); background: #fff; }
+.topo .envolve { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; flex-wrap: wrap; }
+.marca { font-weight: 700; font-size: 18px; color: var(--texto); text-decoration: none; letter-spacing: -0.01em; }
+.menu { display: flex; gap: 22px; flex-wrap: wrap; }
+.menu a { color: var(--suave); text-decoration: none; font-size: 15px; }
+.menu a:hover, .menu a[aria-current="page"] { color: var(--texto); }
+
+/* Títulos */
+h1, h2, h3 { line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 14px; }
+h1 { font-size: clamp(32px, 5vw, 48px); }
+h2 { font-size: clamp(24px, 3.2vw, 30px); }
+h3 { font-size: 18px; letter-spacing: -0.01em; }
+p { margin: 0 0 14px; }
+.chamada { font-size: 19px; color: var(--suave); max-width: 36em; }
+
+section { padding: 64px 0; }
+section + section { border-top: 1px solid var(--linha); }
+
+/* Abertura da empresa */
+.abertura { padding: 80px 0 64px; }
+.abertura h1 { max-width: 15em; }
+
+/* Cartão do app na página inicial */
+.cartao-app {
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 28px;
+  align-items: center;
+  padding: 28px;
+  border: 1px solid var(--linha);
+  border-radius: 20px;
+  background: var(--fundo);
+  text-decoration: none;
+  color: inherit;
+}
+.cartao-app img { width: 112px; height: 112px; border-radius: 26px; }
+.cartao-app h3 { font-size: 22px; margin-bottom: 6px; }
+.cartao-app p { color: var(--suave); margin-bottom: 10px; }
+.cartao-app .mais { color: var(--azul); font-weight: 600; }
+.cartao-app:hover { border-color: #c9d3e6; }
+
+/* Faixa escura do app */
+.capa {
+  background: linear-gradient(135deg, #1d3f9a 0%, var(--noite) 70%);
+  color: #fff;
+  padding: 72px 0;
+}
+.capa .envolve { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: center; }
+.capa h1 { color: #fff; }
+.capa .chamada { color: #c9d4f0; }
+.capa .icone { width: 88px; height: 88px; border-radius: 22px; margin-bottom: 22px; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+
+.botao {
+  display: inline-block;
+  background: #fff;
+  color: var(--azul-escuro);
+  font-weight: 600;
+  padding: 13px 22px;
+  border-radius: 12px;
+  text-decoration: none;
+  margin-top: 8px;
+}
+.botao[aria-disabled="true"] { opacity: .85; cursor: default; }
+.aviso-botao { display: block; font-size: 14px; color: #9fb0da; margin-top: 10px; }
+
+/* Ilustração de chamada (desenhada, não é captura de tela) */
+.ilustra { display: flex; flex-direction: column; gap: 12px; max-width: 340px; justify-self: end; width: 100%; }
+.chamada-item {
+  display: flex; align-items: center; gap: 14px;
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 16px;
+  padding: 14px 16px;
+}
+.chamada-item .bola { width: 40px; height: 40px; border-radius: 50%; flex: none; display: grid; place-items: center; font-weight: 700; font-size: 15px; }
+.chamada-item .bola.ok { background: #dbe6ff; color: var(--azul-escuro); }
+.chamada-item .bola.nao { background: rgba(255,255,255,.12); color: #c9d4f0; }
+.chamada-item strong { display: block; font-size: 15px; color: #fff; }
+.chamada-item span { font-size: 13px; color: #9fb0da; }
+.chamada-item .etiqueta { margin-left: auto; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; }
+.etiqueta.toca { background: #dcfce7; color: #166534; }
+.etiqueta.bloq { background: rgba(255,255,255,.12); color: #c9d4f0; }
+
+/* Grades de texto */
+.grade { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 28px; }
+.grade p { color: var(--suave); margin: 0; }
+
+.lista-limpa { list-style: none; padding: 0; margin: 0; }
+.lista-limpa li { padding: 12px 0; border-bottom: 1px solid var(--linha); }
+.lista-limpa li:last-child { border-bottom: 0; }
+
+.duas-colunas { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+
+.plano { border: 1px solid var(--linha); border-radius: 18px; padding: 26px; }
+.plano .preco { font-size: 15px; color: var(--suave); margin-bottom: 14px; }
+.plano ul { margin: 0; padding-left: 20px; color: var(--suave); }
+.plano li { margin-bottom: 6px; }
+
+.fundo-claro { background: var(--fundo); }
+
+/* Texto longo (política) */
+.texto { max-width: 720px; }
+.texto h2 { font-size: 22px; margin-top: 36px; }
+.texto ul { padding-left: 22px; }
+.texto li { margin-bottom: 8px; }
+.data { color: var(--suave); font-size: 15px; }
+
+/* Dados da empresa e rodapé */
+.dados { display: grid; grid-template-columns: max-content 1fr; gap: 6px 24px; margin: 0; }
+.dados dt { color: var(--suave); }
+.dados dd { margin: 0; }
+
+.rodape { background: var(--fundo); border-top: 1px solid var(--linha); padding: 32px 0; font-size: 15px; color: var(--suave); }
+.rodape .envolve { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.rodape a { color: var(--suave); }
+
+@media (max-width: 760px) {
+  body { font-size: 16px; }
+  section { padding: 48px 0; }
+  .abertura { padding: 56px 0 40px; }
+  .capa { padding: 48px 0; }
+  .capa .envolve, .duas-colunas, .grade { grid-template-columns: 1fr; gap: 28px; }
+  .ilustra { justify-self: start; }
+  .cartao-app { grid-template-columns: 1fr; padding: 22px; gap: 16px; }
+  .cartao-app img { width: 80px; height: 80px; border-radius: 20px; }
+  .dados { grid-template-columns: 1fr; }
+  .dados dd { margin-bottom: 10px; }
+}

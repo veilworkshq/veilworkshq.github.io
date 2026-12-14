@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://veilworkshq.github.io/sitemap.xml
